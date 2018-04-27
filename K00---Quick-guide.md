@@ -12,7 +12,7 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
 
 ## Kuorra Model
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra.png?raw=true "Kuorra model")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra.png "Kuorra model")
 
 ***
 
@@ -20,9 +20,9 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
 
 + In a terminal write **python -m pip install kuorra**, this download all requirements packages.
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/install_kourra.png?raw=true "Install Kuorra")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/install_kourra.png?raw=true "Install Kuorra")
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_installed.png?raw=true "Kuorra installed")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_installed.png?raw=true "Kuorra installed")
 
 
 ****
@@ -31,7 +31,7 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
 
 + In a terminal write **python -m pip install kuorra ---upgrade**, this update all requirements packages.
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_upgrade.png?raw=true "Kuorra upgrade")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_upgrade.png?raw=true "Kuorra upgrade")
 
 ****
 
@@ -83,11 +83,11 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
 
 **kuorra new project_name**
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_new.png?raw=true "kuorra new")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_new.png?raw=true "kuorra new")
 
 + Acme Store MVC Skeleton
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/vs_code.png?raw=true "VS code")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/vs_code.png?raw=true "VS code")
 
 ****
 
@@ -97,19 +97,19 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
 
 + The database script is written in the file **data + schema.sql**.
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/schme.png?raw=true "Schema")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/schme.png?raw=true "Schema")
 
 + Connect to MySQL server using *mysql cli*, *mysql workbench* or any other application.
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/mysql_0.png?raw=true "Mysql cli")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/mysql_0.png?raw=true "Mysql cli")
 
 + Execute the script **schema.sql** for create the DB.
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/mysql_1.png?raw=true "source schema.sql")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/mysql_1.png?raw=true "source schema.sql")
 
 + Products table
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/products.png?raw=true "Products table")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/products.png?raw=true "Products table")
 
 + In the file **application + models + model_products.py** modify the connection parameters
 
@@ -118,7 +118,7 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
   - **db_user** = 'your user name'
   - **db_pw** = 'your password'
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/config.png?raw=true "Config")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/config.png?raw=true "Config")
 
 ****
 
@@ -128,11 +128,11 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
 
 **kuorra dep**
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_dep.png?raw=true "kuorra dep")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_dep.png?raw=true "kuorra dep")
 
 + For stop de server press **Ctrl + C**.
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_stop.png?raw=true "Stop")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_stop.png?raw=true "Stop")
 
 ****
 
@@ -146,25 +146,25 @@ Use Kuorra to create a MVC skeleton for work with Web.py, MySQL and Heroku App.
 
 + https://localhost:8080/products/view/1
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_view.png?raw=true "view.html")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_view.png?raw=true "view.html")
 
 ****
 
 + https://localhost:8080/products/insert
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_insert.png?raw=true "insert.html")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_insert.png?raw=true "insert.html")
 
 ****
 
 + https://localhost:8080/products/delete/1
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_delete.png?raw=true "delete.html")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_delete.png?raw=true "delete.html")
 
 ****
 
 + https://localhost:8080/products/edit/1
 
-![Alt text](https://github.com/salvadorhm/kuorra/tree/master/docs/images/kuorra_edit.png?raw=true "edit.html")
+![Alt text](https://github.com/salvadorhm/kuorra/blob/master/docs/images/kuorra_edit.png?raw=true "edit.html")
 
 ****
 
