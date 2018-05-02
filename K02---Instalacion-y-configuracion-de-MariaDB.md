@@ -1,5 +1,4 @@
-* k03 - Instalación y configuración de MariaDB
-
+* Instalación y configuración de MariaDB
 
 MariaDB Existen diferentes herramientas para gestionar BD relacionales, como por ejemplo MySQL, MariaDB, SQLServer, PostgresSQL, entre otras, para trabajar con Kuorra se recomienda MariaDB basado en MySQL y completamente compatible.
 
